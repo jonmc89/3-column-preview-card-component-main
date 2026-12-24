@@ -97,3 +97,45 @@ button:hover {
   border-bottom-left-radius: 1.2rem;
   background-color: var(--green-950);
 }
+
+/* Media Queries */
+
+/* Tablet */
+
+@media screen and (min-width: 51.25rem) {
+  body {
+    padding: 5.5rem;
+  }
+}
+
+/* Desktop */
+
+@media screen and (min-width: 64rem) {
+  main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  section {
+    padding: 3rem;
+    width: 19.1875rem;
+    height: 31.25rem;
+  }
+
+  .section-text-content {
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .sedans {
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 1.2rem;
+  }
+
+  .luxury {
+    border-top-right-radius: 1.2rem;
+    border-bottom-left-radius: 0;
+  }
+}
